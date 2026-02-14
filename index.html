@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С 14 февраля, Поля ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Прогресс бар навигации -->
+  <div class="nav-progress">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Canvas для частиц -->
+  <canvas id="canvas"></canvas>
+
+  <!-- Параллакс слои -->
+  <div class="parallax-layer layer1">
+    <svg width="150" height="150" viewBox="0 0 24 24" fill="#ff69b4">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+    </svg>
+  </div>
+  <div class="parallax-layer layer2">
+    <svg width="200" height="200" viewBox="0 0 24 24" fill="#ff1493">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+    </svg>
+  </div>
+  <div class="parallax-layer layer3">
+    <svg width="100" height="100" viewBox="0 0 24 24" fill="#ffb6c1">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+    </svg>
+  </div>
+  <div class="parallax-layer layer4">
+    <svg width="120" height="120" viewBox="0 0 24 24" fill="#ff69b4" opacity="0.3">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+    </svg>
+  </div>
+  <div class="parallax-layer layer5">
+    <svg width="80" height="80" viewBox="0 0 24 24" fill="#ff1493" opacity="0.25">
+      <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+    </svg>
+  </div>
+
+  <!-- Hero секция -->
+  <section id="hero">
+    <div class="container hero-content fade-in scale" id="heroTitle">
+      <h1>Поля ❤️</h1>
+      <p class="hero-sub" style="font-size: 1.8rem; margin: 2rem 0; color: #ffb6c1; opacity: 0.9;">С днём влюблённых. Хочу просто напомнить — ты для меня очень важный человек.</p>
+      <a href="#photos" class="btn">Дальше</a>
+    </div>
+  </section>
+
+  <!-- Фото галерея -->
+  <section id="photos">
+    <div class="container">
+      <h2 class="fade-in">Наши моменты</h2>
+      <div class="photo-grid">
+        <div class="photo-card fade-in">
+          <div class="photo-placeholder">
+            <img src="img/1.png" alt="">
+          </div>
+          <div class="photo-info">
+            <h4></h4>
+          </div>
+        </div>
+
+        <div class="photo-card fade-in">
+<div class="photo-placeholder">
+            <img src="img/2.jpg" alt="">
+          </div>
+          <div class="photo-info">
+            <h4></h4>
+          </div>
+        </div>
+
+                <div class="photo-card fade-in">
+          <div class="photo-placeholder">
+            <img src="img/3.png" alt="">
+          </div>
+          <div class="photo-info">
+            <h4></h4>
+          </div>
+        </div>
+
+                <div class="photo-card fade-in">
+          <div class="photo-placeholder">
+            <img src="img/4.png" alt="">
+          </div>
+          <div class="photo-info">
+            <h4></h4>
+          </div>
+        </div>
+
+                <div class="photo-card fade-in">
+          <div class="photo-placeholder">
+            <img src="img/5.png" alt="">
+          </div>
+          <div class="photo-info">
+            <h4></h4>
+          </div>
+        </div>
+
+                <div class="photo-card fade-in">
+          <div class="photo-placeholder">
+            <img src="img/6.png" alt="">
+          </div>
+          <div class="photo-info">
+            <h4></h4>
+          </div>
+        </div>
+
+                <div class="photo-card fade-in">
+          <div class="photo-placeholder">
+            <img src="img/7.png" alt="">
+          </div>
+          <div class="photo-info">
+            <h4></h4>
+          </div>
+        </div>
+
+                <div class="photo-card fade-in">
+          <div class="photo-placeholder">
+            <img src="img/8.png" alt="">
+          </div>
+          <div class="photo-info">
+            <h4>Моя любимая фотка</h4>
+          </div>
+        </div>
+
+                        <div class="photo-card fade-in">
+          <div class="photo-placeholder">
+            <img src="img/9.png" alt="">
+          </div>
+          <div class="photo-info">
+            <h4></h4>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Таймлайн отношений -->
+  <section id="timeline">
+    <div class="container">
+      <h2 class="fade-in">Как все развивалось</h2>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-date">15 июня 2022</div>
+            <h3>Начало</h3>
+            <p>Тогда стало понятно — будет интересно, нам с тобой было очень тяжело, мы через многое прошли...</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-date">Август 2023</div>
+            <h3>Первая совместная поездка</h3>
+            <p>Море, солнце, пластун пахпах и ты рядом — что может быть лучше?</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-date">Декабрь 2025</div>
+            <h3>Поворотный Новый год</h3>
+            <p>Этот новый год заполмнился мне больше всех, так как именно после него все начало меняться в лучшую сторону. Наши отношения стали налаживаться</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-date">Лето 2025 - по сей день</div>
+            <h3>Ремонт</h3>
+            <p>Вот столько времени мы потратили на него, но я рад что мы почти закончили. Было очень тяжело..</p>
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-content">
+            <div class="timeline-date">Февраль 2026</div>
+            <h3>Сегодня</h3>
+            <p>Уже почти 4 года вместе, и каждый день я люблю тебя всё больше</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Цитата -->
+  <section id="quote">
+    <div class="container">
+      <div class="quote-section fade-in">
+        <div class="quote">
+          С тобой спокойно, интересно и по-настоящему живо. Это редкое сочетание.
+        </div>
+        <div class="quote-author">— И это ценю</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Поздравление -->
+  <section id="greeting">
+    <div class="container">
+      <div class="card fade-in">
+        <h2>Поле</h2>
+        <p>С 14 февраля. Без громких слов — просто скажу, что рядом с тобой мне хорошо.</p>
+        <p>Мне нравится, как мы общаемся, как смеёмся, как можем спорить и всё равно оставаться на одной стороне. Это дорогого стоит.</p>
+        <p>Спасибо тебе за характер, за честность и за тепло, которое ты даёшь.</p>
+        <p>Я рад, что мы идём этот путь вместе.</p>
+        <p style="font-style: italic; text-align: right; margin-top: 2rem; font-size: 1.3rem;">
+          Я всегда буду рядом<br>❤️
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Интерактивная секция -->
+  <section id="surprise">
+    <div class="container">
+      <h2 class="fade-in">Небольшой интерактив</h2>
+      <div class="interactive-area">
+        <canvas id="floating-hearts" width="400" height="300"></canvas>
+        <button class="btn" id="heartButton" style="z-index: 10;">Нажми</button>
+        <p id="surpriseMessage" style="margin-top: 2rem; font-size: 1.5rem; opacity: 0; transition: opacity 0.5s; color: #ffb6c1;"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Магазин подарков -->
+  <section id="shop" class="shop-section">
+    <div class="container">
+      <h2 class="fade-in">Выбери, как проведём время</h2>
+      <p class="fade-in" style="max-width: 700px; margin: 2rem auto; opacity: 0.9;">Можно выбрать несколько вариантов — всё реализуем.</p>
+      
+      <div class="shop-grid">
+        <div class="gift-card cinema fade-in" data-name="Кино">
+          <i class="fas fa-film gift-icon"></i>
+          <h3 class="gift-title">Кино вечер</h3>
+          <p class="gift-desc">Фильм и спокойный вечер</p>
+        </div>
+        <div class="gift-card cafe fade-in" data-name="Кафе">
+          <i class="fas fa-coffee gift-icon"></i>
+          <h3 class="gift-title">Уютное кафе</h3>
+          <p class="gift-desc">Тёплый чай, десерт и разговоры</p>
+        </div>
+        <div class="gift-card park fade-in" data-name="Парк">
+          <i class="fas fa-tree gift-icon"></i>
+          <h3 class="gift-title">Прогулка в парке</h3>
+          <p class="gift-desc">Свежий воздух, красивые виды и рука в руке</p>
+        </div>
+        <div class="gift-card spa fade-in" data-name="Спа">
+          <i class="fas fa-spa gift-icon"></i>
+          <h3 class="gift-title">Спа день</h3>
+          <p class="gift-desc">Расслабляющий массаж, ароматерапия и полный релакс</p>
+        </div>
+        <div class="gift-card travel fade-in" data-name="Путешествие">
+          <i class="fas fa-plane gift-icon"></i>
+          <h3 class="gift-title">Шанс разить позвоночник</h3>
+          <p class="gift-desc">Погонять где-нибудь за городом, где много снега на тюбинге.</p>
+        </div>
+        <div class="gift-card dinner fade-in" data-name="Романтический ужин">
+          <i class="fas fa-utensils gift-icon"></i>
+          <h3 class="gift-title">Ресторан</h3>
+          <p class="gift-desc">Ужин вне дома</p>
+        </div>
+      </div>
+
+      <div class="cart-summary fade-in">
+        <h3>Твои выбранные подарки:</h3>
+        <div class="cart-items" id="cartItems">
+          <p style="color: rgba(255,255,255,0.6);">Пока ничего не выбрано...</p>
+        </div>
+        <div class="total-count" id="totalCount">0 подарков</div>
+        <button class="btn" id="confirmBtn" style="margin-top: 1.5rem; background: linear-gradient(45deg, #ffb6c1, #ff69b4);">Подтвердить выбор ❤️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Сделано для Поли<br>14 февраля 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
